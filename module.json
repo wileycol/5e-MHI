@@ -1,0 +1,18 @@
+{
+  "name": "5e-MHI",
+  "title": "5e MHI (Skills, Feats, Classes, Items)",
+  "description": "Adds new skills, feats, classes, and items to the dnd5e system.",
+  "version": "0.0.1",
+  "author": "wileycol",
+  "minimumCoreVersion": "11",
+  "compatibleCoreVersion": "11",
+  "systems": [
+    { "id": "dnd5e", "type": "system", "compatibility": { "minimum": "3", "verified": "3" } }
+  ],
+  "scripts": ["src/module.js", "src/dnd5e-patches.js"],
+  "styles": ["styles/styles.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "packs": [],
+  "manifest": "https://raw.githubusercontent.com/wileycol/5e-MHI/main/module.json",
+  "download": "https://github.com/wileycol/5e-MHI/archive/refs/heads/main.zip"
+}
